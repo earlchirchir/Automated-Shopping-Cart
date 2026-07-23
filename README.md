@@ -18,5 +18,3 @@ The **Automated Shopping Cart** streamlines retail checkout by allowing shoppers
 - 16x2 / 20x4 I2C Character LCD Display
 - Rechargeable Li-Ion Power Management Circuit
 
----
-*Transferred from original project portfolio to official GitHub repository.*
