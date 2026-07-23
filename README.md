@@ -2,6 +2,15 @@
 
 An autonomous smart shopping cart system featuring RFID item scanning, load-cell weight verification, and telemetry billing integration.
 
+## 📸 Project Gallery
+| Smart Cart Front View | Smart Cart Side View |
+| :---: | :---: |
+| ![Cart Front](images/cart_front.jpg) | ![Cart Side](images/cart_side.jpg) |
+
+| 3D CAD & Tracker Design | Custom PCB & Components |
+| :---: | :---: |
+| ![CAD Design](images/cart_3d_cad.jpg) | ![Mounted PCB](images/tracker_pcb_mounted.jpg) |
+
 ## 📖 Overview
 The **Automated Shopping Cart** streamlines retail checkout by allowing shoppers to scan items directly as they place them into the cart. An integrated load cell continuously verifies item weights against an onboard database to prevent checkout discrepancies, while real-time telemetry transmits cart contents to the store's central billing system.
 
@@ -17,4 +26,3 @@ The **Automated Shopping Cart** streamlines retail checkout by allowing shoppers
 - HX711 Load Cell Amplifier + Weight Sensor
 - 16x2 / 20x4 I2C Character LCD Display
 - Rechargeable Li-Ion Power Management Circuit
-
