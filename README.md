@@ -1,8 +1,8 @@
-# 🛒 Automated Shopping Cart
+# Automated Shopping Cart
 
-An autonomous smart shopping cart system featuring RFID item scanning, load-cell weight verification, and telemetry billing integration.
+A shopper-following smart shopping cart that bills items automatically by RFID. Final-year project for the BSc in Mechatronic Engineering at Jomo Kenyatta University of Agriculture and Technology (JKUAT), October 2017 to August 2018. Designed, built and tested with one other student; awarded Grade A.
 
-## 📸 Project Gallery
+## Project Gallery
 | Smart Cart Front View | Smart Cart Side View |
 | :---: | :---: |
 | ![Cart Front](images/cart_front.jpg) | ![Cart Side](images/cart_side.jpg) |
@@ -11,18 +11,14 @@ An autonomous smart shopping cart system featuring RFID item scanning, load-cell
 | :---: | :---: |
 | ![CAD Design](images/cart_3d_cad.jpg) | ![Mounted PCB](images/tracker_pcb_mounted.jpg) |
 
-## 📖 Overview
-The **Automated Shopping Cart** streamlines retail checkout by allowing shoppers to scan items directly as they place them into the cart. An integrated load cell continuously verifies item weights against an onboard database to prevent checkout discrepancies, while real-time telemetry transmits cart contents to the store's central billing system.
+## How it works
+- **Following:** the shopper carries a small ultrasonic tracker, synchronised with the cart over XBee radio. The cart follows within about 4 m while carrying up to 4 kg.
+- **Safety:** ultrasonic and infrared proximity sensors stop the cart before it hits an obstacle.
+- **Checkout:** an RFID reader (EM-18) identifies each item as it goes in and adds it to the bill automatically.
 
-## 🛠️ Key Features
-- **RFID & Barcode Item Scanning:** Instant item detection as products enter the cart.
-- **Load Cell Weight Verification:** Dual load cell sensors verify added product weights to prevent item switching or missed scans.
-- **Microcontroller Telemetry:** Wi-Fi / MQTT telemetry sending cart subtotals directly to the POS billing counter.
-- **Onboard LCD Display:** Displays itemized list, running total, and cart status to the shopper.
-
-## 🔌 Hardware Architecture
-- Microcontroller (ESP32 / Arduino)
-- RFID RC522 Reader Module
-- HX711 Load Cell Amplifier + Weight Sensor
-- 16x2 / 20x4 I2C Character LCD Display
-- Rechargeable Li-Ion Power Management Circuit
+## Hardware
+- Arduino Mega 2560 (main controller) and Arduino Uno
+- XBee radios and a shopper-carried ultrasonic tracker
+- Ultrasonic and infrared proximity sensors
+- EM-18 RFID reader
+- DC drive motors and custom-etched PCBs
